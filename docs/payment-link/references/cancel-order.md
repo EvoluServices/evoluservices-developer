@@ -18,6 +18,8 @@ BasicAuth
 |---|---|---|---|---|
 |uuid|path|string|sim|Uuid do Link de Pagamento a ser cancelado|
 
+
+
 ## Erros
 
 Os erros desse método são do tipo `HTTP 500`
