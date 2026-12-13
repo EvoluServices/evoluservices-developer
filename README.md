@@ -1,41 +1,59 @@
-# Website
+# EvoluServices Developer
 
-This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+Documentação técnica da EvoluServices, construída com [Docusaurus 3](https://docusaurus.io/).
 
-### Installation
+## Requisitos
 
-```
-$ yarn
-```
+- Node.js 24 LTS
+- npm 11 ou superior
 
-### Local Development
+Com o NVM instalado, use a versão definida em `.nvmrc`:
 
-```
-$ yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
+```bash
+nvm install
+nvm use
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Instalação
 
-### Deployment
-
-Using SSH:
-
-```
-$ USE_SSH=true yarn deploy
+```bash
+npm install
 ```
 
-Not using SSH:
+## Desenvolvimento local
 
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
+```bash
+npm start
 ```
 
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+O site será iniciado em `http://localhost:3000/evoluservices-developer/` com atualização automática durante o desenvolvimento.
+
+## Build de produção
+
+```bash
+npm run build
+```
+
+Os arquivos estáticos serão gerados no diretório `build`.
+
+Para validar o resultado localmente:
+
+```bash
+npm run serve
+```
+
+## Publicação no GitHub Pages
+
+Usando SSH:
+
+```bash
+USE_SSH=true npm run deploy
+```
+
+Usando HTTPS:
+
+```bash
+GIT_USER=<usuario-do-github> npm run deploy
+```
+
+O comando gera o site e publica os arquivos na branch `gh-pages`.
