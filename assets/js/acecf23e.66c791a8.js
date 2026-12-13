@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkevoluservices_developer)?globalThis.webpackChunkevoluservices_developer:globalThis.webpackChunkevoluservices_developer=[]).push([[1903],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/evoluservices-developer/blog","blogTitle":"Blog","authorsListPath":"/evoluservices-developer/blog/authors"}')}}]);
