@@ -79,6 +79,12 @@ const config = {
                     },
                     {
                         type: "doc",
+                        docId: "split/split-payments",
+                        label: "Split de Pagamentos",
+                        position: "left",
+                    },
+                    {
+                        type: "doc",
                         docId: "credential/credentials-info",
                         label: "Credenciais",
                         position: "left",
